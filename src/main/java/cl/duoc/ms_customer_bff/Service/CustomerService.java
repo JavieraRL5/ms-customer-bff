@@ -27,4 +27,13 @@ public class CustomerService {
 
         return customer1;
     }
+    public Customer getCustomerById(int id){
+        if(id ==1){
+            return new Customer (1,"1-1","Javiera");
+        }else if (id ==2){
+            return new Customer(2,"1-2","Javiera 2");
+        }else{
+            return null;
+        }
+    }
 }
